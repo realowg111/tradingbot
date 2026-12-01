@@ -1,4 +1,4 @@
-# tradingbot
+# claude skills
 
 Recherche et backtests pour un futur bot de trading automatisé (MoonX ou MT5).
 
