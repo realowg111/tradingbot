@@ -2,4 +2,4 @@ __pycache__/
 *.pyc
 .env
 *.session
-scripts/hedge_backtest/results.csv
+trading/hedge_backtest/results.csv
